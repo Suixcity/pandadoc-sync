@@ -1,0 +1,12 @@
+# Provides the @functions_framework.http decorator
+functions-framework==3.4.0
+# Used for all REST API calls (PandaDoc, HubSpot)
+requests==2.31.0
+# Google API Client for Google Drive
+google-api-python-client==2.110.0
+# Google Auth libraries
+google-auth==2.23.4
+google-auth-httplib2==0.1.1
+# Google Cloud client for Secret Manager
+google-cloud-secret-manager==2.16.2
+# hmac and hashlib are built-in, no need to list
